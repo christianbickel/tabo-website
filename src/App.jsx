@@ -6,11 +6,19 @@ import Projects from './components/Projects'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 import Impressum from './components/Impressum'
+import Datenschutz from './components/Datenschutz'
+import Avv from './components/Avv'
 import Blog from './components/Blog'
 import BlogArticle from './components/BlogArticle'
 
 function isStandalonePage(hash) {
-  return hash === '#impressum' || hash === '#blog' || hash.startsWith('#blog/')
+  return (
+    hash === '#impressum' ||
+    hash === '#datenschutz' ||
+    hash === '#avv' ||
+    hash === '#blog' ||
+    hash.startsWith('#blog/')
+  )
 }
 
 function App() {
@@ -37,6 +45,14 @@ function App() {
 
   if (page === '#impressum') {
     return <Impressum />
+  }
+
+  if (page === '#datenschutz') {
+    return <Datenschutz />
+  }
+
+  if (page === '#avv') {
+    return <Avv />
   }
 
   if (page === '#blog') {

@@ -1,31 +1,13 @@
-import nodemailer from 'nodemailer'
-
-const smtpHost = process.env.SMTP_HOST
-const smtpPort = Number(process.env.SMTP_PORT || 587)
-const smtpUser = process.env.SMTP_USER
-const smtpPass = process.env.SMTP_PASS || process.env.SMTP_PASSWORD
-const smtpSecure = (process.env.SMTP_SECURE || `${smtpPort === 465}`) === 'true'
-const smtpFrom = process.env.SMTP_FROM || smtpUser
-
-const transporter = smtpHost && smtpUser && smtpPass
-  ? nodemailer.createTransport({
-      host: smtpHost,
-      port: smtpPort,
-      secure: smtpSecure,
-      auth: {
-        user: smtpUser,
-        pass: smtpPass,
-      },
-    })
-  : null
+import { getLettermintConfig, sendLettermintEmail } from './lib/lettermint.js'
 
 export default async function handler(req, res) {
   if (req.method !== 'POST') {
     return res.status(405).json({ error: 'Method not allowed.' })
   }
 
-  if (!transporter || !smtpFrom) {
-    return res.status(500).json({ error: 'SMTP Konfiguration ist unvollstaendig.' })
+  const { apiToken, from } = getLettermintConfig()
+  if (!apiToken || !from) {
+    return res.status(500).json({ error: 'LETTERMINT_API oder LETTERMINT_FROM ist nicht gesetzt.' })
   }
 
   const { name, email, message } = req.body || {}
@@ -35,8 +17,9 @@ export default async function handler(req, res) {
   }
 
   try {
-    await transporter.sendMail({
-      from: smtpFrom,
+    await sendLettermintEmail({
+      apiToken,
+      from,
       to: 'christian@tabo.li',
       replyTo: email,
       subject: `Neue Website-Anfrage von ${name}`,

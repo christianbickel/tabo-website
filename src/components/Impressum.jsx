@@ -154,6 +154,20 @@ export default function Impressum() {
             &copy; {new Date().getFullYear()} Tabo GmbH. Alle Rechte
             vorbehalten.
           </p>
+          <div className="flex items-center gap-4">
+            <a href="#blog" className="hover:text-charcoal transition-colors">
+              Blog
+            </a>
+            <a href="#avv" className="hover:text-charcoal transition-colors">
+              AVV
+            </a>
+            <a href="#datenschutz" className="hover:text-charcoal transition-colors">
+              Datenschutz
+            </a>
+            <a href="#impressum" className="hover:text-charcoal transition-colors">
+              Impressum
+            </a>
+          </div>
         </div>
       </footer>
     </div>

@@ -20,18 +20,31 @@ const projects = [
   {
     name: 'Cater.Work',
     url: 'https://cater.work',
-    logo: null,
-    logoBg: 'bg-accent',
+    logo: '/logos/caterwork.png',
+    logoBg: 'bg-white',
+    logoWordmark: 'cater.work',
+    logoWordmarkClass: 'text-[#232323]',
     description:
       'Plattform für die Catering-Branche, die es ermöglicht, Personal und Events in Minuten zu organisieren — automatisierte Personalplanung statt WhatsApp-Chaos.',
   },
   {
     name: 'BookForm',
     url: 'https://bookform.eu',
-    logo: null,
-    logoBg: 'bg-[#111827]',
+    logo: '/logos/bookform.png',
+    logoBg: 'bg-[#f4f7f9]',
     description:
       'Online-Formulare und Terminbuchung für Websites — ohne Code, einbettbar als iFrame oder Link, inklusive Kalender-Anbindung und mehrsprachiger Oberfläche.',
+  },
+  {
+    name: 'Tabo.Media',
+    url: 'https://tabo.media',
+    logo: null,
+    logoBg: 'bg-[#141414]',
+    logoWordmark: 'tabo.media',
+    logoWordmarkClass: 'text-white',
+    logoSubtitle: 'Betriebliche Bildung',
+    description:
+      'Lernplattform für Teams: Kurse, Videos, Dokumente, Live-Termine und Zertifikate — klar geführt, messbar und im eigenen Corporate Design.',
   },
 ]
 
@@ -51,8 +64,8 @@ export default function Projects() {
           Aktuelle Projekte & Beteiligungen
         </h2>
 
-        <div className="grid md:grid-cols-2 xl:grid-cols-4 gap-8">
-          {projects.map(({ name, url, logo, logoBg, description }) => (
+        <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-8">
+          {projects.map(({ name, url, logo, logoBg, logoWordmark, logoWordmarkClass, logoSubtitle, description }) => (
             <a
               key={name}
               href={url}
@@ -63,7 +76,27 @@ export default function Projects() {
             >
               {/* Logo area */}
               <div className={`${logoBg} h-32 flex items-center justify-center p-6`}>
-                {logo ? (
+                {logoWordmark ? (
+                  <div className="flex items-center gap-3">
+                    {logo && (
+                      <img
+                        src={logo}
+                        alt=""
+                        className="h-14 w-14 object-contain"
+                      />
+                    )}
+                    <div className="text-left">
+                      <span className={`block text-2xl font-semibold tracking-tight leading-none ${logoWordmarkClass || 'text-white'}`}>
+                        {logoWordmark}
+                      </span>
+                      {logoSubtitle && (
+                        <span className="mt-1.5 block text-xs text-white/55">
+                          {logoSubtitle}
+                        </span>
+                      )}
+                    </div>
+                  </div>
+                ) : logo ? (
                   <img
                     src={logo}
                     alt={name}

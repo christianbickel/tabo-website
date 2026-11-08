@@ -1,0 +1,397 @@
+.avv-page {
+  --avv-primary: #0f172a;
+  --avv-accent: #2563eb;
+  --avv-bg: #f8fafc;
+  --avv-card: #ffffff;
+  --avv-text: #334155;
+  --avv-border: #cbd5e1;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--avv-text);
+  background-color: var(--avv-bg);
+}
+
+.avv-page .avv-container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: var(--avv-card);
+  padding: 3rem;
+  border-radius: 12px;
+  box-shadow:
+    0 4px 6px -1px rgb(0 0 0 / 0.1),
+    0 2px 4px -2px rgb(0 0 0 / 0.1);
+}
+
+.avv-page h1 {
+  font-size: 1.875rem;
+  color: var(--avv-primary);
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.avv-page .avv-subtitle {
+  text-align: center;
+  color: #64748b;
+  margin-bottom: 2.5rem;
+  font-size: 0.95rem;
+}
+
+.avv-page h2 {
+  font-size: 1.25rem;
+  color: var(--avv-primary);
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 0.3rem;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+.avv-page p,
+.avv-page li {
+  margin-bottom: 0.75rem;
+  font-size: 0.95rem;
+}
+
+.avv-page ul {
+  padding-left: 1.5rem;
+}
+
+.avv-page a {
+  color: var(--avv-accent);
+}
+
+.avv-page .avv-party-box {
+  background: #f1f5f9;
+  border: 1px solid var(--avv-border);
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.avv-page .avv-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.avv-page .avv-form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.avv-page .avv-form-group.full-width {
+  grid-column: span 2;
+}
+
+.avv-page label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--avv-primary);
+  margin-bottom: 0.25rem;
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  word-break: break-word;
+}
+
+.avv-page input[type='text'],
+.avv-page input[type='email'],
+.avv-page input[type='date'] {
+  padding: 0.6rem;
+  border: 1px solid var(--avv-border);
+  border-radius: 6px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.avv-page input[type='text']:focus,
+.avv-page input[type='email']:focus,
+.avv-page input[type='date']:focus {
+  border-color: var(--avv-accent);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.avv-page input[readonly] {
+  background: #f8fafc;
+  color: #475569;
+}
+
+.avv-page .avv-sign-date-line {
+  margin: 0.75rem 0 1rem;
+  font-size: 0.95rem;
+}
+
+.avv-page .avv-sign-pad-wrap {
+  margin: 0.75rem 0 1rem;
+}
+
+.avv-page .avv-sign-pad {
+  display: block;
+  width: 100%;
+  height: 140px;
+  touch-action: none;
+  background: #fff;
+  border: 1px dashed var(--avv-border);
+  border-radius: 8px;
+  cursor: crosshair;
+}
+
+.avv-page .avv-sign-pad-actions {
+  margin-top: 0.5rem;
+}
+
+.avv-page .avv-sign-pad-actions button {
+  padding: 0.45rem 0.9rem;
+  font-size: 0.85rem;
+}
+
+.avv-page .avv-client-signature-wrap {
+  margin: 0.75rem 0 1rem;
+}
+
+.avv-page .avv-client-signature {
+  display: block;
+  max-width: 100%;
+  height: 100px;
+  object-fit: contain;
+  object-position: left center;
+  background: #fff;
+  border: 1px solid var(--avv-border);
+  border-radius: 8px;
+  pointer-events: none;
+  user-select: none;
+}
+
+.avv-page .avv-consent-box {
+  margin-top: 2rem;
+  padding: 1.25rem 1.5rem;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 8px;
+}
+
+.avv-page .avv-consent-label {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--avv-primary);
+  cursor: pointer;
+}
+
+.avv-page .avv-consent-label input {
+  margin-top: 0.25rem;
+  flex-shrink: 0;
+}
+
+.avv-page .avv-ees-note {
+  margin: 0.75rem 0 0;
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.avv-page .avv-audit-box {
+  margin-top: 1.5rem;
+  padding: 1.25rem 1.5rem;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.avv-page .avv-audit-box p {
+  margin-bottom: 0.35rem;
+}
+
+.avv-page .avv-audit-id {
+  word-break: break-all;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.8rem;
+}
+
+.avv-page .avv-feedback {
+  margin-top: 1.25rem;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+.avv-page .avv-feedback.success {
+  color: #166534;
+}
+
+.avv-page .avv-feedback.error {
+  color: #b91c1c;
+}
+
+.avv-page button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.avv-page.is-signed .avv-sign-pad-wrap,
+.avv-page.is-signed .avv-consent-box {
+  display: none;
+}
+
+.avv-page .avv-container.avv-pdf-export .avv-btn-container,
+.avv-page .avv-container.avv-pdf-export .avv-feedback,
+.avv-page .avv-container.avv-pdf-export .avv-ees-note {
+  display: none !important;
+}
+
+.avv-page .avv-container.avv-pdf-export,
+.avv-page .avv-container.avv-pdf-export * {
+  overflow: visible !important;
+  text-overflow: clip !important;
+}
+
+.avv-page .avv-container.avv-pdf-export .avv-form-grid {
+  grid-template-columns: 1fr !important;
+}
+
+.avv-page .avv-container.avv-pdf-export .avv-form-group.full-width {
+  grid-column: span 1 !important;
+}
+
+.avv-page .avv-container.avv-pdf-export label {
+  white-space: normal !important;
+  word-break: break-word !important;
+}
+
+.avv-page table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0 1.5rem 0;
+  font-size: 0.9rem;
+}
+
+.avv-page th,
+.avv-page td {
+  border: 1px solid var(--avv-border);
+  padding: 0.75rem;
+  text-align: left;
+}
+
+.avv-page th {
+  background-color: #f1f5f9;
+  color: var(--avv-primary);
+}
+
+.avv-page .avv-signature-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-top: 2.5rem;
+  page-break-inside: avoid;
+}
+
+.avv-page .avv-signature-box {
+  padding-top: 1rem;
+}
+
+.avv-page .avv-signature-image {
+  display: block;
+  width: 220px;
+  height: 72px;
+  margin: 0.5rem 0 0.75rem;
+  background-image: url('/unterschrift-cb.png');
+  background-repeat: no-repeat;
+  background-position: left center;
+  background-size: contain;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-user-drag: none;
+}
+
+.avv-page .avv-btn-container {
+  text-align: center;
+  margin-top: 3rem;
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.avv-page button {
+  background-color: var(--avv-accent);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.avv-page button:hover {
+  background-color: #1d4ed8;
+}
+
+.avv-page button.secondary {
+  background-color: #64748b;
+}
+
+.avv-page button.secondary:hover {
+  background-color: #475569;
+}
+
+@media (max-width: 768px) {
+  .avv-page .avv-container {
+    padding: 1.5rem;
+  }
+
+  .avv-page .avv-form-grid,
+  .avv-page .avv-signature-section {
+    grid-template-columns: 1fr;
+  }
+
+  .avv-page .avv-form-group.full-width {
+    grid-column: span 1;
+  }
+}
+
+@media print {
+  .avv-page {
+    background: white;
+  }
+
+  .avv-page .avv-nav,
+  .avv-page .avv-footer,
+  .avv-page .avv-btn-container,
+  .avv-page .avv-sign-pad-actions,
+  .avv-page .avv-consent-box,
+  .avv-page .avv-ees-note {
+    display: none !important;
+  }
+
+  .avv-page .avv-main {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+  }
+
+  .avv-page .avv-container {
+    box-shadow: none;
+    padding: 0;
+  }
+
+  .avv-page input {
+    border: none !important;
+    border-bottom: 1px dotted #000 !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+
+  .avv-page .avv-sign-pad {
+    display: none !important;
+  }
+
+  .avv-page .avv-client-signature,
+  .avv-page .avv-audit-box {
+    display: block !important;
+  }
+}
