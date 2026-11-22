@@ -46,6 +46,14 @@ const projects = [
     description:
       'Lernplattform für Teams: Kurse, Videos, Dokumente, Live-Termine und Zertifikate — klar geführt, messbar und im eigenen Corporate Design.',
   },
+  {
+    name: 'Softomat',
+    url: 'https://softomat.eu',
+    logo: '/logos/softomat.png',
+    logoBg: 'bg-[#dfe6ea]',
+    description:
+      'Web-Software nach Maß zum verbindlichen Fixpreis — schnell geliefert, ohne laufende Lizenzkosten und sicher in der EU gehostet.',
+  },
 ]
 
 export default function Projects() {
