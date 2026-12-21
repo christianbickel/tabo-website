@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Christian Bickel
+N:Bickel;Christian;;;
+TITLE:Co-Founder
+ORG:Tabo
+TEL;TYPE=CELL:+43 660 5280444
+EMAIL;TYPE=WORK:christian@tabo.li
+URL;TYPE=WORK:https://tabo.li
+URL;TYPE=LinkedIn:https://www.linkedin.com/in/bickelchristian/
+END:VCARD 

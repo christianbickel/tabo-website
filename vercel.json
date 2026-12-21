@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/team/christian-bickel",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/team/christian-bickel/",
+      "destination": "/index.html"
+    }
+  ]
+}
